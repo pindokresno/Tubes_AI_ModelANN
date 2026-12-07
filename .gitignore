@@ -1,0 +1,5 @@
+﻿# datasets (large) and generated outputs
+Tubes_AI_2026/
+run_tubes.py
+plots/
+*.keras
